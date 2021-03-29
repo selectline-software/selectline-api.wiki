@@ -6,14 +6,17 @@ Swagger ist eine Open-Source Werkzeugsammlung, um HTTP-Webservices zu erstellen,
 ### Wo finde ich Swagger in der SelectLine API?
 Mit jeder Installation der API wird auch die zu dieser Version zugehörige Hilfe inkl. Swagger installiert.
 * Wenn Sie den Link zur Hilfeseite nicht kennen, öffnen Sie den Mobile Manager --> Seite Webseite die Hilfe aufrufen - "...api/help".
+![Mobile Manager](https://user-images.githubusercontent.com/31447000/112790428-99b4fc00-905f-11eb-8e32-c459972e0a04.png)
 * Unter Grundlagen - Swagger wählen --> "Swagger-Dokumentation und Testumgebung" auswählen.
-![Mobile Manager]("E:\Temp\29-03-_2021_07-13-11.png")
+
 
 ### Wie benutzte ich Swagger?
 Fasst alle Funktionen der API erfordern eine Anmeldung / einen gültigen Token. Wenn Sie bereits in Ihrer Anwendung eine Anmeldung implementiert haben und einen gültigen Token zurückerhalten, können Sie diesen für Testzwecke auch direkt in Swagger einsetzen und brauchen sich hier nicht erneut anmelden.
 * Um sich per Swagger anzumelden, wählen Sie "Account" --> "POST/Login" öffnen und oben rechts "Try it out" klicken.
+![Account Login](https://user-images.githubusercontent.com/31447000/112790748-53ac6800-9060-11eb-957b-2df0a94b8e3d.png)
 * Benutzeranmeldung eingeben ("Appkey" entfernen, wenn nicht vorhanden) --> Excecute.
 * Wenn erfolgreich "AccessToken" aus dem Response kopieren, nach ganz oben scrollen --> "Authorize" klicken und Token einfügen --> "Authorize" klicken.
+![Authorize](https://user-images.githubusercontent.com/31447000/112791013-e3eaad00-9060-11eb-8334-30fbfeb67ec9.png)
 
 ### Erste Abfrage
 Abfragen können in der Regel direkt durchgeführt werden und liefern somit die ersten Ergebnisse. Wichtig zu wissen ist, dass beim Abfragen mehrerer Datensätze immer nur die ersten 10 zurückgegeben werden, wenn keine Anzahl definiert wurde.
