@@ -7,6 +7,7 @@ Swagger ist eine Open-Source Werkzeugsammlung, um HTTP-Webservices zu erstellen,
 Mit jeder Installation der API wird auch die zu dieser Version zugehörige Hilfe inkl. Swagger installiert.
 * Wenn Sie den Link zur Hilfeseite nicht kennen, öffnen Sie den Mobile Manager --> Seite Webseite die Hilfe aufrufen - "...api/help".
 * Unter Grundlagen - Swagger wählen --> "Swagger-Dokumentation und Testumgebung" auswählen.
+![Mobile Manager]("E:\Temp\29-03-_2021_07-13-11.png")
 
 ### Wie benutzte ich Swagger?
 Fasst alle Funktionen der API erfordern eine Anmeldung / einen gültigen Token. Wenn Sie bereits in Ihrer Anwendung eine Anmeldung implementiert haben und einen gültigen Token zurückerhalten, können Sie diesen für Testzwecke auch direkt in Swagger einsetzen und brauchen sich hier nicht erneut anmelden.
