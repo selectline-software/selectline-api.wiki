@@ -19,7 +19,7 @@ Mit jeder Installation der API wird auch die zu dieser Version zugehörige Hilfe
 ## Wie benutze ich Swagger?
 Fasst alle Funktionen der API erfordern eine Anmeldung / einen gültigen Token. Wenn Sie bereits in Ihrer Anwendung eine Anmeldung implementiert haben und einen gültigen Token zurückerhalten, können Sie diesen für Testzwecke auch direkt in Swagger einsetzen und brauchen sich hier nicht erneut anmelden.
 * Um sich per Swagger anzumelden, wählen Sie "Account", öffnen dann "POST/Login" und klicken oben rechts auf "Try it out".
-![Account Login](https://user-images.githubusercontent.com/31447000/112790748-53ac6800-9060-11eb-957b-2df0a94b8e3d.png)
+![grafik](https://github.com/selectline-software/selectline-api/assets/31447000/b57f6fb9-9bd5-473b-9ef2-246390c2443d)
 *  Daten in der Benutzeranmeldung eingeben ("Appkey" entfernen, wenn nicht vorhanden) --> Excecute.
 * Wenn erfolgreich "AccessToken" aus dem Response kopieren, nach ganz oben scrollen --> "Authorize" klicken und Token einfügen --> "Authorize" klicken.
 ![Authorize](https://user-images.githubusercontent.com/31447000/112791013-e3eaad00-9060-11eb-8334-30fbfeb67ec9.png)
