@@ -4,9 +4,6 @@
 Swagger ist eine Open-Source Werkzeugsammlung, um HTTP-Webservices zu erstellen, zu dokumentieren und zu nutzen. In der mit der SelectLine API mitgelieferten Installation, dient Swagger als Test- und Dokumentationsumgebung.
 
 ## Wo finde ich Swagger in der SelectLine API?
-### Demo-Installation
-Um sich einen Überblick zu verschaffen, kann die Demo genutzt werden. Für Tests ist die eigene Installation vorzuziehen, die dann in der zugehörigen Version vorliegt.
-https://demo.slmobile.de/demoApi/swagger/ui/index#/
 
 ### Eigene Installation
 Mit jeder Installation der API wird auch die zu dieser Version zugehörige Hilfe inkl. Swagger installiert.
